@@ -1,0 +1,21 @@
+version: "1.0.0"
+title: "Indian Opinion news briefs"
+description: "Search Indian news briefs from 600+ outlets, with corroboration counts and per-outlet framing"
+instructions: |
+  This recipe connects goose to the Indian Opinion MCP server at https://indianopinion.org/mcp.
+
+  Use search_briefs to find published briefs by text, category or date, and get_brief for a single
+  brief with its sources, corroboration count and how each outlet framed the story. Public tools need
+  no sign-in. Account tools (topics, digest, breaking news) need a token from signup_start and
+  signup_verify; send it as an Authorization: Bearer header.
+extensions:
+  - type: streamable_http
+    name: indian-opinion
+    uri: https://indianopinion.org/mcp
+    timeout: 300
+    description: "Indian news briefs from 600+ outlets with corroboration counts and per-outlet framing"
+activities:
+  - "message: Ask about Indian news, or start with one of these."
+  - "What are the biggest Indian news stories today?"
+  - "Find briefs about the RBI from the last week"
+  - "Compare how outlets framed today's top story"
