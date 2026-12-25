@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "indian-opinion",
+  "description": "Indian news briefs synthesised from 600+ outlets, with corroboration counts and per-outlet framing",
+  "version": "0.3.3",
+  "author": {
+    "name": "Indian Opinion",
+    "email": "ashin@indianopinion.org",
+    "url": "https://indianopinion.org"
+  }
+}
