@@ -1,0 +1,15 @@
+{
+  "name": "indian-opinion",
+  "description": "Indian Opinion news briefs for Claude Code",
+  "owner": {
+    "name": "Indian Opinion",
+    "email": "ashin@indianopinion.org"
+  },
+  "plugins": [
+    {
+      "name": "indian-opinion",
+      "source": "./claude-code/plugins/indian-opinion",
+      "description": "Search Indian news briefs from 600+ outlets with corroboration counts and per-outlet framing"
+    }
+  ]
+}
